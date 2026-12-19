@@ -8,10 +8,10 @@
 <!-- PROJECT LOGO -->
 <br />
 
-<h3 align="center">AI Core Enterprise</h3>
+<h3 align="center">AI Core</h3>
 
 <p align="center">
-  Enterprise-grade .NET 10 AI Assistant Web API with modern architecture.
+  Personal open-source .NET 10 AI Assistant Web API with clean architecture.
   <br />
   <a href="https://github.com/necmettincimen/ai-core"><strong>Explore the docs »</strong></a>
   <br />
@@ -40,7 +40,7 @@
 ---
 
 ## About The Project
-This project is an enterprise-grade .NET 10 Web API that demonstrates modern AI integration using Ollama with Llama3. It showcases clean architecture principles, enterprise best practices, and production-ready features including health checks, caching, security headers, API versioning, and comprehensive monitoring. The application is designed for learning, demonstration, and integration into enterprise environments.
+This project is a personal open-source .NET 10 Web API that demonstrates modern AI integration using Ollama with Llama3. It showcases clean architecture principles with health checks, caching, security headers, API versioning and monitoring. It is built for learning and demonstration.
 
 ### Built With
 - [.NET 10](https://dotnet.microsoft.com/) - Web framework
@@ -105,7 +105,7 @@ Once the application is running, you can access:
   POST http://localhost:8080/api/assistant/ask
   Content-Type: application/json
   {
-    "question": "What is enterprise architecture?"
+    "question": "What is clean architecture?"
   }
   ```
 
@@ -150,27 +150,12 @@ curl -X POST http://localhost:8080/api/assistant/generate-text \
   -d '{"prompt":"Write about AI","maxTokens":150}'
 ```
 
-#### **Mülakat İçin Gösterebileceğiniz Özellikler**
-
-```bash
-# Streaming AI (Real-time yanıt)
-POST /api/assistant/ask-streaming
-{"question": "Explain microservices"}
- 
-# Embedding Generation (Vektör temsili)
-POST /api/assistant/embedding  
-{"text": "enterprise architecture"}
- 
-# Text Generation (Parametrik üretim)
-POST /api/assistant/generate-text
-{"prompt": "Write about AI", "maxTokens": 150}
-```
 
 ---
 
 ## Roadmap
 - [x] Clean Architecture implementation
-- [x] Enterprise health checks
+- [x] Health checks
 - [x] Distributed caching with Redis
 - [x] API versioning and documentation
 - [x] Security headers and middleware
@@ -188,7 +173,7 @@ See the [open issues](https://github.com/necmettincimen/ai-core/issues) for more
 ---
 
 ## Architecture
-This project follows Clean Architecture principles with enterprise-grade patterns:
+This project follows Clean Architecture principles with clean architecture patterns:
 
 ```
 AiCore/
@@ -210,11 +195,11 @@ AiCore/
 - **DTO Pattern**: Data transfer objects for API contracts
 - **Middleware Pipeline**: Cross-cutting concerns (logging, security, etc.)
 
-**Enterprise Features:**
+**Key Features:**
 
 - **Health Checks**: AI service, memory, and system monitoring
 - **Caching Strategy**: Hybrid local + distributed Redis caching
-- **API Versioning**: Enterprise API version management
+- **API Versioning**: API versioning
 - **Security**: XSS protection, CSRF protection, security headers
 - **Logging**: Structured logging with request correlation
 - **Documentation**: OpenAPI 3.1 with Scalar UI
